@@ -4,7 +4,7 @@
 
 聊天框界面如下图所示：
 
-![聊天框界面](https://github.com/BartoY/image/blob/main/image-20210225164931302.png)
+![聊天框界面](https://github.com/BartoY/image/blob/main/chat1.png)
 
 ## 聊天室功能
 
@@ -58,9 +58,9 @@ Java中编写网络通信程序，就必须用到java.net包下面的API； 在�
 
 第四步：根据输入流对象读取数据，向输出流对象写入数据，读到的，即是客户机发来的，写出的即是发给客户机的。	
 
-![image-20210317200534177](https://github.com/BartoY/image/blob/main/image-20210313162204459.png)
+![image-20210317200534177](https://github.com/BartoY/image/blob/main/chat2.png)
 
 ## 类间关系图
 
-![image-20210313112400013](https://github.com/BartoY/image/blob/main/image-20210313112400013.png)
+![image-20210313112400013](https://github.com/BartoY/image/blob/main/chat3.png)
 
